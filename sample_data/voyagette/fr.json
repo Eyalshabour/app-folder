@@ -1,7 +1,7 @@
 {
   "courses": [
     {
-      "description": "artichaut, gribiche - oignon farci, urfa, oeufs de truite",
+      "description": "artichaut, gribiche",
       "name": "AMUSE-BOUCHE"
     },
     {
@@ -9,8 +9,8 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "dorade s\u00e9baste, poireau, sabayon bulle Tomer, fenugrec, persil",
-      "name": "RED SABZI"
+      "description": "aubergine, bouillon de shiitake, noix",
+      "name": "KISHKUSH"
     },
     {
       "description": "canard, orange fum\u00e9e, gel c\u00e9leri, tanzia",
@@ -19,8 +19,8 @@
   ],
   "dessert": [
     {
-      "description": "freekeh souffl\u00e9, croustillant baharat, cr\u00e8me poivre-canelle, sorbet citron vert",
-      "name": "EASY PEASY LEMOn FREEKEH"
+      "description": "poire poch\u00e9e, rifat, sorbet, fenouil, shot de cidre",
+      "name": "RE-PAT"
     }
   ],
   "title": "LA VOYAGETTE"

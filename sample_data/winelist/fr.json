@@ -1,10 +1,6 @@
 {
   "pages": [
     {
-      "categories": [],
-      "title": "CARtE dEs vIns"
-    },
-    {
       "categories": [
         {
           "groups": [
@@ -15,22 +11,26 @@
                   "text": "Antech \u00abLa Bulle Shabour\u00bb, Limoux"
                 },
                 {
-                  "price": "14",
-                  "text": "Benoit Lesufleur \u00abLa Folleti\u00e8rs\u00bb 2020, Normandie"
+                  "price": "20",
+                  "text": "Eric Bordelet \u00abGranit\u00bb 2020, Normandie"
                 },
                 {
                   "price": "22",
                   "text": "Duval \u00abEulalie\u00bb Extra Brut, Bligny"
                 },
                 {
-                  "price": "26",
-                  "text": "Lelarge-Pugeot \u00abSaign\u00e9e de Meunier\u00bb 2016 Brut Nature, Vrigny"
+                  "price": "25",
+                  "text": "Paul Bara \u00abGrand Ros\u00e9 De Bouzy\u00bb NM, Bouzy"
+                },
+                {
+                  "price": "37",
+                  "text": "Bruno Paillard \u00abMill\u00e9sim\u00e9\u00bb 2015, Extra Brut, C\u00f4te Des Blancs"
                 }
               ],
               "name": null
             }
           ],
-          "name": "champagne et effervescent",
+          "name": "CHAMPAGne ET EFFERVESCEnT",
           "note": "12cl"
         },
         {
@@ -39,11 +39,19 @@
               "items": [
                 {
                   "price": "18",
-                  "text": "Alain Chabanon \u00abTr\u00e9lans\u00bb 2022, Saint Guilhem le D\u00e9sert"
+                  "text": "Domaine de la Pinte \u00abSavagnin\u00bb 2018, Jura"
                 },
                 {
-                  "price": "29",
-                  "text": "Bruno Paillard \u00abLe Mesnil\u00bb 2021, Coteaux Grand Cru"
+                  "price": "20",
+                  "text": "Manoir de Mercey \u00abLa Chaume\u00bb 2023, Rully"
+                },
+                {
+                  "price": "26",
+                  "text": "Terres Blanches \u00abLe Vallon\u00bb 2022, Sancerre"
+                },
+                {
+                  "price": "36",
+                  "text": "Marcel Deiss \u00abRotenberg\u00bb 2013, Bergheim"
                 },
                 {
                   "price": "39",
@@ -64,8 +72,17 @@
             {
               "items": [
                 {
+                  "price": "26",
+                  "text": "Borgogno \u00abDerthona\u00bb 2024, Colli Tortonesi"
+                }
+              ],
+              "name": "Italie"
+            },
+            {
+              "items": [
+                {
                   "price": "14",
-                  "text": "Barbadillo \u00abSabalo\u00bb 2023, Tierra de Cadiz"
+                  "text": "Barbadillo \u00abPatinegro\u00bb 2023, Tierra de Cadiz"
                 }
               ],
               "name": "Espagne"
@@ -73,17 +90,12 @@
             {
               "items": [
                 {
-                  "price": "18",
-                  "text": "Holdvogly \u00abVision\u00bb 2019, Tokaji"
-                }
-              ],
-              "name": "Hongrie"
-            },
-            {
-              "items": [
-                {
                   "price": "26",
                   "text": "Nana \u00abChardonnay\u00bb 2023, Mitzpe Ramon"
+                },
+                {
+                  "price": "28",
+                  "text": "Pinto \u00abHolot\u00bb 2023, Yeruham"
                 }
               ],
               "name": "Isra\u00ebl"
@@ -91,8 +103,26 @@
             {
               "items": [
                 {
-                  "price": "29",
-                  "text": "Domaine Oikonomoy \u00abAssyrtiko\u00bb 2014, Cr\u00e8te"
+                  "price": "22",
+                  "text": "Vasse Felix \u00abChardonnay\u00bb 2021, Margaret River"
+                }
+              ],
+              "name": "Australie"
+            },
+            {
+              "items": [
+                {
+                  "price": "24",
+                  "text": "David & Nadia \u00abChenin Blanc\u00bb 2024, Swartland"
+                }
+              ],
+              "name": "Afrique Du Sud"
+            },
+            {
+              "items": [
+                {
+                  "price": "18",
+                  "text": "Kechris \u00abLarmes de Pin\u00bb LN24, Thelassonique"
                 }
               ],
               "name": "Gr\u00e8ce"
@@ -100,14 +130,32 @@
             {
               "items": [
                 {
-                  "price": "24",
-                  "text": "Cristom \u00abEola-Amity Hills\u00bb 2020, Willamette Valley"
+                  "price": "17",
+                  "text": "Shumi \u00abKhikhvi\u00bb 2022, Khaketie"
                 }
               ],
-              "name": "\u00c9tats-Unis"
+              "name": "Georgie"
+            },
+            {
+              "items": [
+                {
+                  "price": "31",
+                  "text": "Chateau Musar 2018, Vall\u00e9e de Bekaa"
+                }
+              ],
+              "name": "Liban"
+            },
+            {
+              "items": [
+                {
+                  "price": "18",
+                  "text": "Holdvolgy \u00abVision\u00bb 2019, Tokaj"
+                }
+              ],
+              "name": "Hongrie"
             }
           ],
-          "name": "blanc"
+          "name": "BLAnC"
         },
         {
           "groups": [
@@ -121,23 +169,31 @@
               "name": "France"
             }
           ],
-          "name": "rose"
+          "name": "ROSE"
         },
         {
           "groups": [
             {
               "items": [
                 {
+                  "price": "16",
+                  "text": "Belaygues \u00abVieux Chai\u00bb 2023, Fronton"
+                },
+                {
                   "price": "18",
-                  "text": "Domaine de la Reni\u00e8re \u00abCabernet Franc\u00bb 2023, Saumur"
+                  "text": "Vial Magn\u00e8res \u00abLes Esp\u00e9rades\u00bb 2022, Collioure"
                 },
                 {
                   "price": "26",
-                  "text": "Domaine Scamandre 2016, Costi\u00e8re de N\u00eemes"
+                  "text": " Scamandre 2016, Costi\u00e8re de N\u00eemes"
+                },
+                {
+                  "price": "28",
+                  "text": "Terres Blanches \u00abLa Louisonne\u00bb 2014, Sancerre"
                 },
                 {
                   "price": "46",
-                  "text": "Hudelot-Baillet \u00abLes Charmes\u00bb 2023, Chambolle-Musigny 1er Cru"
+                  "text": "Hudelot \u00ab1er Cru les charmes\u00bb 2024 Chambolle Musigny"
                 }
               ],
               "name": "France"
@@ -155,10 +211,10 @@
               "items": [
                 {
                   "price": "18",
-                  "text": "Quinta Da Carolina \u00abDouro\u00bb 2019"
+                  "text": "Lopez De Heredia \u00abBosconia\u00bb 2015, Rioja"
                 }
               ],
-              "name": "Portugal"
+              "name": "Espagne"
             },
             {
               "items": [
@@ -201,9 +257,14 @@
               "name": "Uruguay"
             }
           ],
-          "name": "rouge"
+          "name": "ROUGE"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false,
+        "gap_after_page_title": 2.5,
+        "gap_before_subgroup": 1
+      },
       "title": "VInS AU VERRE"
     },
     {
@@ -229,15 +290,23 @@
               "name": "Australie"
             }
           ],
-          "name": "bulles"
+          "name": "BULLES"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "249",
-                  "text": "Pascal Agrapart \u00abMin\u00e9ral\u00bb 2019, Blanc de Blancs Grand Cru"
+                  "price": "125",
+                  "text": "Guy Borat \u00abThetys\u00bb Brut , Grand Cru"
+                },
+                {
+                  "price": "225",
+                  "text": "Bruno Paillard \u00abMill\u00e9sim\u00e9\u00bb 2015, Blanc de Blancs "
+                },
+                {
+                  "price": "349",
+                  "text": "Larmandier Bernier \u00abVieilles vignes du Levant\u00bb 2016, Blanc de Blancs Grand Cru"
                 },
                 {
                   "price": "395",
@@ -253,16 +322,8 @@
             {
               "items": [
                 {
-                  "price": "124",
-                  "text": "Bruno Paillard \u00abDosage Z\u00e9ro\u00bb Extra Brut"
-                },
-                {
                   "price": "199",
                   "text": "Bruno Paillard \u00abBlanc de Noirs\u00bb Extra Brut"
-                },
-                {
-                  "price": "309",
-                  "text": "Andre Beaufort \u00abAmbonnay\u00bb 2006 Brut, Grand Cru"
                 }
               ],
               "name": "Montagne de Reims"
@@ -270,16 +331,12 @@
             {
               "items": [
                 {
-                  "price": "119",
-                  "text": "Tarlant \u00abZERO\u00bb, Brut Nature"
-                },
-                {
                   "price": "282",
                   "text": "Tarlant \u00abBAM\u00bb 2009, Brut Nature"
                 },
                 {
                   "price": "286",
-                  "text": "Bollinger \u00abLa Grande Ann\u00e9e.\u00bb 2014 Extra Brut"
+                  "text": "Bollinger \u00abLa Grande Ann\u00e9e\u00bb 2014, Extra Brut"
                 },
                 {
                   "price": "402",
@@ -299,6 +356,10 @@
             {
               "items": [
                 {
+                  "price": "114",
+                  "text": "Edouard Duval \u00abEulalie\u00bb Brut"
+                },
+                {
                   "price": "349",
                   "text": "Edouard Duval 2018, Brut Nature"
                 }
@@ -306,12 +367,16 @@
               "name": "C\u00f4te des Bars"
             }
           ],
-          "name": "champagnes blancs"
+          "name": "CHAMPAGnES BLAnCS"
         },
         {
           "groups": [
             {
               "items": [
+                {
+                  "price": "113",
+                  "text": "Paul Bara \u00abGrand Ros\u00e9 De Bouzy\u00bb Brut, Grand Cru"
+                },
                 {
                   "price": "180",
                   "text": "Andr\u00e9 Beaufort \u00abAmbonnay\u00bb Ros\u00e9 Brut, Grand Cru"
@@ -324,10 +389,6 @@
                 {
                   "price": "121",
                   "text": "Tarlant \u00abZERO\u00bb, Brut Nature"
-                },
-                {
-                  "price": "141",
-                  "text": "Geoffroy \u00abRos\u00e9 de Saign\u00e9e\u00bb 2020, Cumi\u00e8res 1er Cru"
                 },
                 {
                   "price": "212",
@@ -348,11 +409,28 @@
                 }
               ],
               "name": "C\u00f4te des Blancs"
+            },
+            {
+              "items": [
+                {
+                  "price": "144",
+                  "text": "Olivier Horiot \u00abS\u00e8ve En Barmont \u00bb 2017, Ros\u00e9 des Riceys, Brut Nature"
+                },
+                {
+                  "price": "152",
+                  "text": "Lelarge-Pugeot \u00abSaign\u00e9e de Meunier\u00bb 2016, Brut Nature"
+                }
+              ],
+              "name": "C\u00f4te des Bars"
             }
           ],
-          "name": "champagnes rose"
+          "name": "CHAMPAGnES ROSE"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false,
+        "gap_after_page_title": 2.5
+      },
       "title": "CHAMPAGnE ET EFFERVESCEnTS"
     },
     {
@@ -381,15 +459,11 @@
               "items": [
                 {
                   "price": "149",
-                  "text": "Sphera \u00abSauvignon Blanc\u00bb 2022"
-                },
-                {
-                  "price": "149",
                   "text": "Sphera \u00abFirst Page\u00bb 2022"
                 },
                 {
                   "price": "191",
-                  "text": "Zur \u00abLevanter\u00bb 2022, Tal Gezer"
+                  "text": "Zur \u00abLevanter\u00bb 2022, Tel Gezer"
                 }
               ],
               "name": "Haute Jud\u00e9e"
@@ -412,7 +486,7 @@
               "name": "N\u00e9guev"
             }
           ],
-          "name": "Isra\u00ebl"
+          "name": "ISRA\u00ebL"
         },
         {
           "groups": [
@@ -436,7 +510,7 @@
                 },
                 {
                   "price": "306",
-                  "text": "Domaine Hatzidakis \u00abLouros\u00bb 2016 Vignes Centenaires"
+                  "text": "Domaine Hatzidakis \u00abLouros\u00bb 2016, Vignes Centenairess"
                 }
               ],
               "name": "Ile de Santorin"
@@ -453,32 +527,18 @@
                 }
               ],
               "name": "Cr\u00e8te"
-            }
-          ],
-          "name": "Gr\u00e8ce"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "141",
-                  "text": "Il Carpino \u00abMalvasia\u00bb 2018, San Floriano del Collio"
-                }
-              ],
-              "name": "Friuli - Venezia Giula"
             },
             {
               "items": [
                 {
-                  "price": "131",
-                  "text": "Borgogno \u00abDerthona\u00bb 2024, Colli Tortonesi"
+                  "price": "82",
+                  "text": "Kechris \u00abLarmes de Pin\u00bb LN24, Thelassonique"
                 }
               ],
-              "name": "Pi\u00e9mont"
+              "name": "Mac\u00e9doine"
             }
           ],
-          "name": "italie"
+          "name": "GR\u00e8CE"
         },
         {
           "groups": [
@@ -504,12 +564,24 @@
                 {
                   "price": "78",
                   "text": "Domaine de Marsyas \u00abB-Qa\u00bb 2019"
+                },
+                {
+                  "price": "144",
+                  "text": "Ch\u00e2teau Musar 2018, Ghazir"
+                },
+                {
+                  "price": "167",
+                  "text": "Ch\u00e2teau Musar 2016, Ghazir"
+                },
+                {
+                  "price": "228",
+                  "text": "Ch\u00e2teau Musar 1997, Ghazir"
                 }
               ],
               "name": "Vall\u00e9e de la Bekaa"
             }
           ],
-          "name": "liban"
+          "name": "LIBAn"
         },
         {
           "groups": [
@@ -517,7 +589,11 @@
               "items": [
                 {
                   "price": "79",
-                  "text": "Domaine de Baccari 2023"
+                  "text": "Domaine de Baccari, 2023"
+                },
+                {
+                  "price": "123",
+                  "text": "Domaine de Baccari \u00abPremi\u00e8re Blanc\u00bb 2021"
                 }
               ],
               "name": "Mekn\u00e8s"
@@ -532,7 +608,7 @@
               "name": "Les Coteaux de L'Atlas"
             }
           ],
-          "name": "maroc"
+          "name": "MAROC"
         },
         {
           "groups": [
@@ -546,73 +622,17 @@
               "name": "Cappadocia"
             }
           ],
-          "name": "turquie"
+          "name": "TURQUIE"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false,
+        "gap_after_page_title": 2
+      },
       "title": "VInS BLAnCS - MEDITERRAnnEE"
     },
     {
       "categories": [
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "83",
-                  "text": "Marcel Deiss \u00abZellenberg\u00bb 2024"
-                },
-                {
-                  "price": "94",
-                  "text": "Domaine Kirrenbourg \u00abSylvaner Roche Granitique\u00bb 2022, Kaysersberg"
-                },
-                {
-                  "price": "96",
-                  "text": "Domaine Agap\u00e9 \u00abOsterberg\u00bb 2023, Ribeauvill\u00e9 Grand Cru"
-                },
-                {
-                  "price": "89",
-                  "text": "Trimbach \u00abGewurztraminer\u00bb 2017, Ribeauvill\u00e9"
-                },
-                {
-                  "price": "524",
-                  "text": "Trimbach \u00abClos Saint Hune\u00bb 2015, Rosacker Grand Cru Monopole"
-                }
-              ],
-              "name": null
-            }
-          ],
-          "name": "Alsace"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "89",
-                  "text": "Guy Amiot & Fils \u00abLes Grands Champs\u00bb 2016, Aligot\u00e9"
-                },
-                {
-                  "price": "108",
-                  "text": "Domaine Aurore Bachelet \u00abChardonnay\u00bb 2023"
-                },
-                {
-                  "price": "356",
-                  "text": "Domaine de la Vougeraie \u00abClos de la Chapelle\u00bb 2022, Chassagne-Montrachet 1er Cru"
-                },
-                {
-                  "price": "545",
-                  "text": "Domaine Mugnier \u00abClos de la Mar\u00e9chale\u00bb 2015, Nuits St Georges 1er Cru"
-                },
-                {
-                  "price": "962",
-                  "text": "Domaine Ponsot \u00abCorton\u00bb 2012, Aloxe-Corton Grand Cru"
-                }
-              ],
-              "name": null
-            }
-          ],
-          "name": "Bourgogne"
-        },
         {
           "groups": [
             {
@@ -633,21 +653,53 @@
               "name": null
             }
           ],
-          "name": "Chablis"
+          "name": "CHABLIS"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "189",
-                  "text": "Bruno Paillard \u00abLe Mesnil\u00bb 2021, Coteaux Grand Cru"
+                  "price": "100",
+                  "text": "Manoir de Mercey \u00abLa Chaume\u00bb 2023, Rully"
+                },
+                {
+                  "price": "111",
+                  "text": "Domaine Saint-Jacques \u00abMarissou\u00bb 2024, Rully 1er Cru"
+                },
+                {
+                  "price": "124",
+                  "text": "Domaine Michelot \u00abMalpoiriers\u00bb 2020, C\u00f4tes d'Or"
+                },
+                {
+                  "price": "201",
+                  "text": "Domaine Aurore Bachelet 2024, Chassagne Montrachet"
+                },
+                {
+                  "price": "222",
+                  "text": "Vincent Bachelet \u00ab1er Cru Les Morgeots\u00bb 2023, Chassagne Montrachet"
+                },
+                {
+                  "price": "249",
+                  "text": "Jean Chartron \u00abMurgers des dents de chiens\u00bb 2023, Saint-Aubin 1er Cru"
+                },
+                {
+                  "price": "545",
+                  "text": "Domaine Mugnier \u00abClos de la Mar\u00e9chale\u00bb 2015, Nuits St Georges 1er Cru"
+                },
+                {
+                  "price": "962",
+                  "text": "Domaine Ponsot \u00abCorton\u00bb 2012, Aloxe-Corton Grand Cru"
+                },
+                {
+                  "price": "",
+                  "text": ""
                 }
               ],
               "name": null
             }
           ],
-          "name": "Champagne"
+          "name": "BOURGOGnE"
         },
         {
           "groups": [
@@ -658,12 +710,16 @@
                   "text": "Domaine de La Reni\u00e8re \u00abCoul\u00e9e d'Arthenay\u00bb 2022, Saumur Puy-Notre-Dame"
                 },
                 {
-                  "price": "94",
-                  "text": "Domaine de la Taille aux Loups \u00ables Hauts de Husseau\u00bb 2024, Montlouis sur Loire"
-                },
-                {
                   "price": "96",
                   "text": "Ch\u00e2teau de Villeneuve \u00abLes Cormiers\u00bb 2022, Saumur"
+                },
+                {
+                  "price": "104",
+                  "text": "Terres Blanches  \u00abLe Vallon\u00bb 2022, Sancerre"
+                },
+                {
+                  "price": "154",
+                  "text": "Domaine Agisson \u00abLa Belle Endormie\u00bb Pouilly Fum\u00e9"
                 },
                 {
                   "price": "157",
@@ -671,7 +727,19 @@
                 },
                 {
                   "price": "188",
-                  "text": "Vacheron \u00abParadis\u00bb 2016, Sancerre"
+                  "text": "Dagueneau \u00abBlanc ETC...\u00bb 2023, Vin De France"
+                },
+                {
+                  "price": "248",
+                  "text": "Dagueneau \u00abPur Sang\u00bb 2023, Vin De France"
+                },
+                {
+                  "price": "198",
+                  "text": "Eric Morgat \u00abFides\u00bb 2018, Savenni\u00e8res"
+                },
+                {
+                  "price": "210",
+                  "text": "Damien Laureau \u00abLa Roche Aux Moines\u00bb 2022, Savenni\u00e8res"
                 },
                 {
                   "price": "651",
@@ -681,8 +749,68 @@
               "name": null
             }
           ],
-          "name": "Vall\u00e9e de la Loire"
+          "name": "VALL\u00e9e DE LA LOIRE"
         },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "83",
+                  "text": "Marcel Deiss \u00abZellenberg\u00bb 2024, Bergheim"
+                },
+                {
+                  "price": "176",
+                  "text": "Marcel Deiss \u00abRotenberg\u00bb 2013, Bergheim"
+                },
+                {
+                  "price": "88",
+                  "text": "Domaine Agap\u00e9 \u00abLimestone\u00bb 2023, Riquewihr"
+                },
+                {
+                  "price": "94",
+                  "text": "Domaine Kirrenbourg \u00abSylvaner Roche Granitique\u00bb 2022, Kaysersberg"
+                },
+                {
+                  "price": "89",
+                  "text": "Trimbach \u00abGewurztraminer\u00bb 2017, Ribeauvill\u00e9"
+                },
+                {
+                  "price": "524",
+                  "text": "Trimbach \u00abClos Saint Hune\u00bb 2015, Rosacker Grand Cru Monopole"
+                }
+              ],
+              "name": null
+            }
+          ],
+          "name": "ALSACE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "79",
+                  "text": "Domaine de La Pinte 2018, Arbois"
+                }
+              ],
+              "name": null
+            }
+          ],
+          "name": "JURA"
+        }
+      ],
+      "layout_overrides": {
+        "category_uppercase": false,
+        "gap_after_category": 1,
+        "gap_after_page_title": 5,
+        "gap_after_subgroup": 1,
+        "gap_before_subgroup": 1
+      },
+      "title": "VInS BLAnCS - FRAnCE NORD"
+    },
+    {
+      "categories": [
         {
           "groups": [
             {
@@ -692,16 +820,20 @@
                   "text": "Famille Perrin \u00abLes Christins\u00bb 2024, Vacqueyras"
                 },
                 {
-                  "price": "145",
-                  "text": "Domaine Jean Michel Gerin \u00abLa Loye\u00bb 2023, Condrieu"
+                  "price": "84",
+                  "text": "Gilles Robin \u00abLes Ch\u00e2taigniers\u00bb 2024, Saint-Peray"
+                },
+                {
+                  "price": "216",
+                  "text": "Gilles Robin 2023, Hermitage"
                 },
                 {
                   "price": "148",
                   "text": "Domaine Pierre Gaillard 2023, Condrieu"
                 },
                 {
-                  "price": "216",
-                  "text": "Gilles Robin 2023, Hermitage"
+                  "price": "217",
+                  "text": "Domaine Pierre Gaillard \u00abL'Octroi\u00bb 2019, Condrieu"
                 },
                 {
                   "price": "301",
@@ -711,7 +843,7 @@
               "name": null
             }
           ],
-          "name": "Vall\u00e9e du Rh\u00f4ne"
+          "name": "VALL\u00e9e DU RH\u00f4Ne"
         },
         {
           "groups": [
@@ -724,34 +856,12 @@
                 {
                   "price": "129",
                   "text": "Ch\u00e2teau Simone 2021, Palette"
-                },
-                {
-                  "price": "129",
-                  "text": "Ch\u00e2teau Sarrins \u00abBlanc Secret\u00bb 1999, Var"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Provence"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "82",
-                  "text": "Alain Chabanon \u00abTr\u00e9lans\u00bb 2022, Montpeyroux"
-                },
-                {
-                  "price": "139",
-                  "text": "Alain Chabanon \u00abTr\u00e9lans\u00bb 2008, Montpeyroux"
-                }
-              ],
-              "name": null
-            }
-          ],
-          "name": "Languedoc"
+          "name": "PROVEnCE"
         },
         {
           "groups": [
@@ -760,15 +870,19 @@
                 {
                   "price": "74",
                   "text": "Vial Magn\u00e8res \u00abArmenn\u00bb 2022, Collioure"
+                },
+                {
+                  "price": "82",
+                  "text": "Alain Chabanon \u00abTr\u00e9lans\u00bb 2022, Montpeyroux"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Roussillon"
+          "name": "LAnGUEDOC-ROUSSILLOn"
         }
       ],
-      "title": "VInS BLAnCS - FRAnCE"
+      "title": "VInS BLAnCS - FRAnCE SUD"
     },
     {
       "categories": [
@@ -797,16 +911,12 @@
                 {
                   "price": "129",
                   "text": "Weingutt Okonomierat Rebholz \u00abVom Muschelkalk\u00bb 2024"
-                },
-                {
-                  "price": "199",
-                  "text": "Weingutt Okonomierat Rebholz \u00abGanz Horn\u00bb 2017, Grosse Gewach"
                 }
               ],
               "name": "Pfalz"
             }
           ],
-          "name": "allemagne"
+          "name": "ALLEMAGnE"
         },
         {
           "groups": [
@@ -817,8 +927,12 @@
                   "text": "Weingut Knoll \u00abFederspiel Gruner Veltiner\u00bb 2025, Loibner"
                 },
                 {
+                  "price": "87",
+                  "text": "Domaine Wachau \u00abKreuzberg\u00bb 2021, Durnstein"
+                },
+                {
                   "price": "141",
-                  "text": "Dom\u00e4ne Wachau \u00abSmaragd Kellerberg\u00bb 2021, Durnstein"
+                  "text": "Domaine Wachau \u00abSmaragd Kellerberg\u00bb 2021, Durnstein"
                 },
                 {
                   "price": "152",
@@ -841,52 +955,7 @@
               "name": "Kamptal"
             }
           ],
-          "name": "autriche"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "202",
-                  "text": "Lopez de Heredia \u00abVina Tondonia\u00bb 2011, Rioja Reserva"
-                },
-                {
-                  "price": "298",
-                  "text": "Lopez de Heredia \u00abVina Tondonia\u00bb 2007, Rioja Reserva"
-                }
-              ],
-              "name": "Rioja"
-            },
-            {
-              "items": [
-                {
-                  "price": "71",
-                  "text": "Barbadillo \u00abSabalo\u00bb 2023"
-                }
-              ],
-              "name": "Andalousie"
-            }
-          ],
-          "name": "Espagne"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "98",
-                  "text": "Oremus \u00abMandolas\u00bb 2022, Tolcsva"
-                },
-                {
-                  "price": "165",
-                  "text": "Barta \u00abOreg Kiraly Dulo\u00bb 2018, Mad Grand Cru"
-                }
-              ],
-              "name": "Tokaji"
-            }
-          ],
-          "name": "hongrie"
+          "name": "AUTRICHE"
         },
         {
           "groups": [
@@ -904,7 +973,95 @@
               "name": "Valais"
             }
           ],
-          "name": "Suisse"
+          "name": "SUISSE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "72",
+                  "text": "Holdvolgy \u00abVision\u00bb 2019, Mad"
+                },
+                {
+                  "price": "117",
+                  "text": "Holdvolgy \u00abExpression\u00bb 2018, Mad"
+                },
+                {
+                  "price": "98",
+                  "text": "Oremus \u00abMandolas\u00bb 2022, Tolcsva"
+                },
+                {
+                  "price": "165",
+                  "text": "Barta \u00abOreg Kiraly Dulo\u00bb 2018, Mad Grand Cru"
+                }
+              ],
+              "name": "Tokaji"
+            }
+          ],
+          "name": "HOnGRIE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "190",
+                  "text": "Lopez de Heredia \u00abVina Gravonia\u00bb 2016, Rioja Reserva"
+                },
+                {
+                  "price": "202",
+                  "text": "Lopez de Heredia \u00abVina Tondonia\u00bb 2011, Rioja Reserva"
+                },
+                {
+                  "price": "298",
+                  "text": "Lopez de Heredia \u00abVina Tondonia\u00bb 2007, Rioja Reserva"
+                }
+              ],
+              "name": "Rioja"
+            },
+            {
+              "items": [
+                {
+                  "price": "71",
+                  "text": "Barbadillo \u00abSabalo\u00bb 2023"
+                },
+                {
+                  "price": "81",
+                  "text": "Barbadillo \u00abPatinegro\u00bb 2022"
+                }
+              ],
+              "name": "Andalousie"
+            }
+          ],
+          "name": "ESPAGnE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "141",
+                  "text": "Il Carpino \u00abMalvasia\u00bb 2018, San Floriano del Collio"
+                }
+              ],
+              "name": "Friulu-Venezia Giula"
+            },
+            {
+              "items": [
+                {
+                  "price": "131",
+                  "text": "Borgogno \u00abDerthona\u00bb 2024, Colli Tortonesi"
+                }
+              ],
+              "name": "Pi\u00e9mont"
+            },
+            {
+              "items": [],
+              "name": ""
+            }
+          ],
+          "name": "ITALIE"
         },
         {
           "groups": [
@@ -918,29 +1075,41 @@
               "name": "Erevan"
             }
           ],
-          "name": "Arm\u00e9nie"
+          "name": "ARM\u00e9nIE"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "176",
-                  "text": "Ch\u00e2teau Pauqu\u00e9 \u00abClos du Paradis\u00bb 2001, Grevenmacher"
+                  "price": "95",
+                  "text": "Shumi \u00abKhikhvi\u00bb 2022"
                 }
               ],
-              "name": "Moselle"
+              "name": "Kakh\u00e9tie"
             }
           ],
-          "name": "LUXEMBOURG"
+          "name": "GEORGIE"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false
+      },
       "title": "VInS BLAnCS - EUROPE"
     },
     {
       "categories": [
         {
           "groups": [
+            {
+              "items": [
+                {
+                  "price": "91",
+                  "text": "Lismore \u00abThe Age of Grace\u00bb 2023"
+                }
+              ],
+              "name": "Greyton"
+            },
             {
               "items": [
                 {
@@ -953,7 +1122,7 @@
                 },
                 {
                   "price": "109",
-                  "text": "David & Nadia \u00abChenin Blanc\u00bb 2022"
+                  "text": "David & Nadia \u00abChenin Blanc\u00bb 2024"
                 },
                 {
                   "price": "119",
@@ -972,19 +1141,10 @@
               "name": "Bot River"
             }
           ],
-          "name": "afrique du sud"
+          "name": "AFRIQUE DU SUD"
         },
         {
           "groups": [
-            {
-              "items": [
-                {
-                  "price": "96",
-                  "text": "Mount Horrocks \u00abWatervale Riesling\u00bb 2024"
-                }
-              ],
-              "name": "Clare Valley"
-            },
             {
               "items": [
                 {
@@ -997,6 +1157,24 @@
             {
               "items": [
                 {
+                  "price": "96",
+                  "text": "Mount Horrocks \u00abWatervale Riesling\u00bb 2024"
+                }
+              ],
+              "name": "Clare Valley"
+            },
+            {
+              "items": [
+                {
+                  "price": "103",
+                  "text": "Vasse Felix \u00abPremier Chardonnay\u00bb 2022"
+                }
+              ],
+              "name": "Margaret River"
+            },
+            {
+              "items": [
+                {
                   "price": "124",
                   "text": "Torbreck \u00abThe Steading blanc\u00bb 2022"
                 }
@@ -1004,19 +1182,10 @@
               "name": "Barossa Valley"
             }
           ],
-          "name": "australie"
+          "name": "AUSTRALIE"
         },
         {
           "groups": [
-            {
-              "items": [
-                {
-                  "price": "251",
-                  "text": "Catena Zapata \u00abAdriana White Bones\u00bb 2020, Luyan de Cuyo"
-                }
-              ],
-              "name": "Mendoza"
-            },
             {
               "items": [
                 {
@@ -1025,9 +1194,18 @@
                 }
               ],
               "name": "Patagonia"
+            },
+            {
+              "items": [
+                {
+                  "price": "251",
+                  "text": "Catena Zapata \u00abAdriana White Bones\u00bb 2020, Luyan de Cuyo"
+                }
+              ],
+              "name": "Mendoza"
             }
           ],
-          "name": "argentine"
+          "name": "ARGEnTIne"
         },
         {
           "groups": [
@@ -1035,11 +1213,19 @@
               "items": [
                 {
                   "price": "94",
-                  "text": "Racines \u00abChardonnay\u00bb 2023"
+                  "text": "Racines \u00abChardonnay\u00bb 2023, Santa-Rita Hills"
                 },
                 {
                   "price": "125",
-                  "text": "\u00c2me Vive \u00abGrenache Blanc\u00bb 2023"
+                  "text": "\u00c2me Vive \u00abGrenache Blanc\u00bb 2023, Ballard Canyon"
+                },
+                {
+                  "price": "138",
+                  "text": "Irene \u00abChardonnay\u00bb 2018, Sonoma Coast"
+                },
+                {
+                  "price": "272",
+                  "text": "Kistlers \u00abLes Noisetiers\u00bb 2020, Russian River"
                 }
               ],
               "name": "Californie"
@@ -1052,22 +1238,9 @@
                 }
               ],
               "name": "Oregon"
-            },
-            {
-              "items": [
-                {
-                  "price": "138",
-                  "text": "Irene \u00abChardonnay\u00bb 2018, Sonoma Coast"
-                },
-                {
-                  "price": "272",
-                  "text": "Kistler \u00abLes Noisetiers\u00bb 2020, Russian River"
-                }
-              ],
-              "name": "Sonoma Valley"
             }
           ],
-          "name": "\u00c9tats-Unis"
+          "name": "\u00c9TATS-UnIS"
         },
         {
           "groups": [
@@ -1081,7 +1254,7 @@
               "name": "Progreso"
             }
           ],
-          "name": "Uruguay"
+          "name": "URUGUAY"
         },
         {
           "groups": [
@@ -1095,9 +1268,40 @@
               "name": "Chubu"
             }
           ],
-          "name": "Japon"
+          "name": "JAPOn"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "98",
+                  "text": "Blank Canvas \u00abAbstract\u00bb 2023"
+                }
+              ],
+              "name": "Marlborough"
+            }
+          ],
+          "name": "noUVELLE-Z\u00e9LAnDE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "66",
+                  "text": "Casas De Bucalemu \u00abSalinas\u00bb 2021"
+                }
+              ],
+              "name": "Leyda Valley"
+            }
+          ],
+          "name": "CHILI"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false
+      },
       "title": "VInS BLAnCS - nOUVEAU MOnDE"
     },
     {
@@ -1120,12 +1324,20 @@
             {
               "items": [
                 {
-                  "price": "191",
-                  "text": "Sea Horse \u00abLennon\u00bb 2019"
+                  "price": "162",
+                  "text": "Zur \u00abPetit Verdot\u00bb 2020"
                 },
                 {
                   "price": "202",
                   "text": "Zur \u00abSharkiya\u00bb 2019"
+                },
+                {
+                  "price": "191",
+                  "text": "Sea Horse \u00abWild Antoine\u00bb 2020"
+                },
+                {
+                  "price": "198",
+                  "text": "Sea Horse \u00abLennon\u00bb 2019"
                 }
               ],
               "name": "Haute Jud\u00e9e"
@@ -1137,22 +1349,26 @@
                   "text": "Abaya \u00abProletar\u00bb 2020"
                 },
                 {
-                  "price": "136",
-                  "text": "Margalit \u00abParadigma\u00bb 2019"
+                  "price": "141",
+                  "text": "Maia \u00abMare Nostrum\u00bb 2023"
+                },
+                {
+                  "price": "228",
+                  "text": "Margalit \u00abCabernet Franc\u00bb 2020"
                 },
                 {
                   "price": "314",
                   "text": "Margalit \u00abEnigma\u00bb 2020"
-                },
-                {
-                  "price": "141",
-                  "text": "Maia \u00abMare Nostrum\u00bb 2023"
                 }
               ],
               "name": "Plaines Costales"
             },
             {
               "items": [
+                {
+                  "price": "141",
+                  "text": "Nana \u00abTethys\u00bb 2022"
+                },
                 {
                   "price": "142",
                   "text": "Pinto \u00abHolot\u00bb 2022"
@@ -1161,25 +1377,7 @@
               "name": "N\u00e9guev"
             }
           ],
-          "name": "Isra\u00ebl"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "78",
-                  "text": "Celler Los Deus \u00abAgusti\u00bb 2022, El Pinel de Brai"
-                },
-                {
-                  "price": "149",
-                  "text": "Clos del Portal \u00abSomni\u00bb 2017, Priorat"
-                }
-              ],
-              "name": "Catalogne"
-            }
-          ],
-          "name": "espagne"
+          "name": "ISRA\u00ebL"
         },
         {
           "groups": [
@@ -1204,54 +1402,27 @@
             {
               "items": [
                 {
-                  "price": "111",
+                  "price": "121",
+                  "text": "Kir Yanii \u00abRamnista\u00bb 2013"
+                },
+                {
+                  "price": "139",
                   "text": "Kir Yanni \u00abRamnista\u00bb 2011"
                 }
               ],
               "name": "Naoussa"
-            }
-          ],
-          "name": "Gr\u00e8ce"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "161",
-                  "text": "Tenuta San Guido \u00abGuidalberto\u00bb 2022, Bolgheri"
-                },
-                {
-                  "price": "585",
-                  "text": "Tenuta San Guido \u00abSassica\u00efa\u00bb 2021, Bolgheri"
-                },
-                {
-                  "price": "791",
-                  "text": "Tenuta San Guido \u00abSassica\u00efa\u00bb 2007, Bolgheri"
-                }
-              ],
-              "name": "Toscane"
             },
             {
               "items": [
                 {
-                  "price": "116",
-                  "text": "Azienda Agricola Ferreri \u00abAl Merat\u00bb 2016, Trapani"
+                  "price": "126",
+                  "text": "Nerantzi \u00abKoniaros\u00bb 2016, Serres"
                 }
               ],
-              "name": "Sicile"
-            },
-            {
-              "items": [
-                {
-                  "price": "196",
-                  "text": "Azienda Agricola San Salvatore \u00abGillo Dorfles\u00bb 2017, Paestum"
-                }
-              ],
-              "name": "Campanie"
+              "name": "Mac\u00e9doine"
             }
           ],
-          "name": "italie"
+          "name": "GR\u00e8CE"
         },
         {
           "groups": [
@@ -1264,6 +1435,10 @@
                 {
                   "price": "251",
                   "text": "Ch\u00e2teau Musar 1998"
+                },
+                {
+                  "price": "263",
+                  "text": "Ch\u00e2teau Musar 2000"
                 }
               ],
               "name": "Vall\u00e9e de la Bekaa"
@@ -1278,7 +1453,7 @@
               "name": "Mont Liban"
             }
           ],
-          "name": "Liban"
+          "name": "LIBAn"
         },
         {
           "groups": [
@@ -1292,7 +1467,7 @@
               "name": "Ankara"
             }
           ],
-          "name": "Turquie"
+          "name": "TURQUIE"
         },
         {
           "groups": [
@@ -1306,7 +1481,7 @@
               "name": "Lattaqui\u00e9"
             }
           ],
-          "name": "Syrie"
+          "name": "SYRIE"
         },
         {
           "groups": [
@@ -1320,14 +1495,15 @@
               "name": "Les Coteaux de L'Atlas"
             }
           ],
-          "name": "Maroc"
+          "name": "MAROC"
         }
       ],
       "layout_overrides": {
+        "category_uppercase": false,
         "gap_after_category": 4,
         "gap_after_group_block": 3,
         "gap_after_item": 2.5,
-        "gap_after_page_title": 18,
+        "gap_after_page_title": 4,
         "gap_before_subgroup": 3
       },
       "title": "VInS ROUGES - MEDITERRAnnEE"
@@ -1339,56 +1515,14 @@
             {
               "items": [
                 {
-                  "price": "239",
-                  "text": "Kirrenbourg \u00abJardin des Oiseaux\u00bb 2021, Kaysersberg"
-                },
-                {
-                  "price": "284",
-                  "text": "Marcel Deiss \u00abBurlenberg\u00bb 1999, Bergheim"
+                  "price": "149",
+                  "text": "Georges R\u00e9my 2015, Bouzy Grand Cru"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Alsace"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "101",
-                  "text": "Blason d'Issan 2018, Margaux"
-                },
-                {
-                  "price": "222",
-                  "text": "Ch\u00e2teau d'Issan 2016, Margaux"
-                },
-                {
-                  "price": "346",
-                  "text": "Ch\u00e2teau Beychevelle 2011, Saint Julien"
-                },
-                {
-                  "price": "991",
-                  "text": "Ch\u00e2teau Mouton Rotschild 1983, Pauillac"
-                },
-                {
-                  "price": "1259",
-                  "text": "Ch\u00e2teau Ang\u00e9lus 2012, Saint Emilion"
-                },
-                {
-                  "price": "2551",
-                  "text": "Ch\u00e2teau Latour 2005, Pauillac"
-                },
-                {
-                  "price": "2950",
-                  "text": "Ch\u00e2teau Lafite Rothschild 2000, Pauillac"
-                }
-              ],
-              "name": null
-            }
-          ],
-          "name": "Bordeaux"
+          "name": "CHAMPAGNE"
         },
         {
           "groups": [
@@ -1403,8 +1537,8 @@
                   "text": "Vincent Bachelet \u00abLes Benoites\u00bb 2023, Chassagne-Montrachet"
                 },
                 {
-                  "price": "222",
-                  "text": "Domaine Hudelot-Baillet \u00abVieilles Vignes\u00bb 2023, Chambolle-Musigny"
+                  "price": "281",
+                  "text": "Domaine Hudelot-Baillet \u00ab1er Cru Les Charmes\u00bb 2024, Chambolle-Musigny"
                 },
                 {
                   "price": "689",
@@ -1434,43 +1568,25 @@
               "name": null
             }
           ],
-          "name": "Bourgogne"
+          "name": "BOURGOGnE"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "76",
-                  "text": "Dominique Piron \u00abC\u00f4te du Py\u00bb 2022, Morgon"
+                  "price": "239",
+                  "text": "Kirrenbourg \u00abJardin des Oiseaux\u00bb 2021, Kaysersberg"
                 },
                 {
-                  "price": "91",
-                  "text": "Mont Bessay \u00abLes Amourettes de Juli\u00e9nas\u00bb 2023, Juli\u00e9nas"
+                  "price": "284",
+                  "text": "Marcel Deiss \u00abBurlenberg\u00bb 1999, Bergheim"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Beaujolais"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "149",
-                  "text": "Georges R\u00e9my 2015, Bouzy Grand Cru"
-                },
-                {
-                  "price": "289",
-                  "text": "Bollinger \u00abLa C\u00f4te aux Enfants\u00bb 2019, A\u00ff Grand Cru"
-                }
-              ],
-              "name": null
-            }
-          ],
-          "name": "Champagne"
+          "name": "ALSACE"
         },
         {
           "groups": [
@@ -1488,59 +1604,105 @@
               "name": null
             }
           ],
-          "name": "Vall\u00e9e de la Loire"
+          "name": "VALL\u00e9E DE LA LOIRE"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "88",
-                  "text": "Domaine Vial Magn\u00e8res \u00abLes Esp\u00e9rades\u00bb 2021, Collioure"
+                  "price": "62",
+                  "text": "Domaine de La Pinte \u00abPinte Bien\u00bb 2023, Arbois"
                 },
                 {
-                  "price": "98",
-                  "text": "Alain Chabanon \u00abMerles aux Alouettes\u00bb 2020, Saint Guilhem Le D\u00e9sert"
-                },
-                {
-                  "price": "161",
-                  "text": "Alain Chabanon \u00abMerles aux Alouettes\u00bb 2013, Saint Guilhem Le D\u00e9sert"
-                },
-                {
-                  "price": "201",
-                  "text": "Domaine L\u00e9on Barral \u00abValini\u00e8res\u00bb 2004, Faug\u00e8res"
-                },
-                {
-                  "price": "619",
-                  "text": "Grange des P\u00e8res 2012, H\u00e9rault"
+                  "price": "71",
+                  "text": "Domaine de La Pinte \u00abTrousseau\u00bb 2025, Arbois"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Languedoc - Roussillon"
+          "name": "JURA"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "173",
-                  "text": "Ch\u00e2teau Simone 2021, Palette"
+                  "price": "76",
+                  "text": "Dominique Piron \u00abC\u00f4te du Py\u00bb 2022, Morgon"
                 },
                 {
-                  "price": "218",
-                  "text": "Domaine de Tr\u00e9vallon 2015, Alpilles"
+                  "price": "91",
+                  "text": "Mont Bessay \u00abLes Amourettes de Juli\u00e9nas\u00bb 2023, Juli\u00e9nas"
                 },
                 {
-                  "price": "619",
-                  "text": "Domaine de Tr\u00e9vallon 2001, Alpilles"
+                  "price": "120",
+                  "text": "Domaine Mont \u00abLe Vieux Bourg\u00bb 2023, Moulin \u00e0 Vent"
+                },
+                {
+                  "price": "160",
+                  "text": "Desjourney 2009, Moulin \u00e0 Vent"
                 }
               ],
               "name": null
             }
           ],
-          "name": "Provence"
+          "name": "BEAUJOLAIS"
+        }
+      ],
+      "layout_overrides": {
+        "gap_after_category": 2,
+        "gap_after_group_block": 3,
+        "gap_after_item": 2.5,
+        "gap_after_page_title": 4,
+        "gap_before_subgroup": 3
+      },
+      "title": "VInS ROUGES - FRAnCE NORD"
+    },
+    {
+      "categories": [
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "81",
+                  "text": "Malescasse \u00abMoulin Rose de Malescasse\u00bb 2020, Haut Medoc"
+                },
+                {
+                  "price": "93",
+                  "text": "Domaine Simon Blanchar \u00abAu Champ De La Fen\u00eatre\u00bb 2020, Montagne Saint Emilion"
+                },
+                {
+                  "price": "101",
+                  "text": "Blason d'Issan 2018, Margaux"
+                },
+                {
+                  "price": "222",
+                  "text": "Ch\u00e2teau d'Issan 2016, Margaux"
+                },
+                {
+                  "price": "346",
+                  "text": "Ch\u00e2teau Beychevelle 2011, Saint Julien"
+                },
+                {
+                  "price": "991",
+                  "text": "Ch\u00e2teau Mouton Rothschild 1983, Pauillac"
+                },
+                {
+                  "price": "1259",
+                  "text": "Ch\u00e2teau Ang\u00e9lus 2012, Saint Emilion"
+                },
+                {
+                  "price": "2551",
+                  "text": "Ch\u00e2teau Latour 2005, Pauillac"
+                }
+              ],
+              "name": null
+            }
+          ],
+          "name": "BORDEAUX"
         },
         {
           "groups": [
@@ -1562,7 +1724,7 @@
               "name": null
             }
           ],
-          "name": "Sud-Ouest"
+          "name": "SUD-OUEST"
         },
         {
           "groups": [
@@ -1573,8 +1735,12 @@
                   "text": "Gilles Robin \u00abPapillon\u00bb 2024, Crozes-Hermitage"
                 },
                 {
-                  "price": "99",
-                  "text": "Domaine Scamandre 2012, Costi\u00e8res de Nimes"
+                  "price": "108",
+                  "text": "Domaine Scamandre 2011, Costi\u00e8res de Nimes"
+                },
+                {
+                  "price": "170",
+                  "text": "Alain Graillot \u00abLa Guiraude\u00bb 2020, Crozes-Hermitage"
                 },
                 {
                   "price": "219",
@@ -1592,17 +1758,58 @@
               "name": null
             }
           ],
-          "name": "Vall\u00e9e du Rh\u00f4ne"
+          "name": "VALL\u00e9E DU RH\u00f4NE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "173",
+                  "text": "Ch\u00e2teau Simone 2021, Palette"
+                },
+                {
+                  "price": "619",
+                  "text": "Domaine de Tr\u00e9vallon 2001, Alpilles"
+                }
+              ],
+              "name": null
+            }
+          ],
+          "name": "PROVENCE"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "88",
+                  "text": "Domaine Vial Magn\u00e8res \u00abLes Esp\u00e9rades\u00bb 2021, Collioure"
+                },
+                {
+                  "price": "98",
+                  "text": "Alain Chabanon \u00abMerles aux Alouettes\u00bb 2020, Saint Guilhem Le D\u00e9sert"
+                },
+                {
+                  "price": "161",
+                  "text": "Alain Chabanon \u00abMerles aux Alouettes\u00bb 2013, Saint Guilhem Le D\u00e9sert"
+                },
+                {
+                  "price": "204",
+                  "text": "Domaine L\u00e9on Barral \u00abValini\u00e8res\u00bb 2004, Faug\u00e8res"
+                },
+                {
+                  "price": "619",
+                  "text": "Grange des P\u00e8res 2012, H\u00e9rault"
+                }
+              ],
+              "name": null
+            }
+          ],
+          "name": "LANGUEDOC - ROUSSILLOn"
         }
       ],
-      "layout_overrides": {
-        "gap_after_category": 4,
-        "gap_after_group_block": 3,
-        "gap_after_item": 2.5,
-        "gap_after_page_title": 18,
-        "gap_before_subgroup": 3
-      },
-      "title": "VInS ROUGES - FRAnCE"
+      "title": "VInS ROUGES - FRAnCE SUD"
     },
     {
       "categories": [
@@ -1611,10 +1818,6 @@
             {
               "items": [
                 {
-                  "price": "69",
-                  "text": "Weingutt Koehler-Ruprecht \u00abSp\u00e4tburgunder\u00bb 2023"
-                },
-                {
                   "price": "243",
                   "text": "Weingutt Friedrich Becker \u00abKammerberg Spatburgunder\u00bb 2017"
                 }
@@ -1622,7 +1825,7 @@
               "name": "Pfalz"
             }
           ],
-          "name": "allemagne"
+          "name": "ALLEMAGnE"
         },
         {
           "groups": [
@@ -1640,7 +1843,7 @@
               "name": "Burgunland"
             }
           ],
-          "name": "autriche"
+          "name": "AUTRICHE"
         },
         {
           "groups": [
@@ -1673,9 +1876,18 @@
                 }
               ],
               "name": "Ribeira del Duero"
+            },
+            {
+              "items": [
+                {
+                  "price": "78",
+                  "text": "Celler Los Deus \u00abAgusti\u00bb 2022, El Pinai De Brai"
+                }
+              ],
+              "name": "Catalogne"
             }
           ],
-          "name": "Espagne"
+          "name": "ESPAGne"
         },
         {
           "groups": [
@@ -1696,8 +1908,8 @@
             {
               "items": [
                 {
-                  "price": "122",
-                  "text": "Borgogno \u00abNo Name\u00bb 2022, Barolo"
+                  "price": "167",
+                  "text": "Castello Di Perno 2016, Barolo"
                 },
                 {
                   "price": "264",
@@ -1709,14 +1921,88 @@
             {
               "items": [
                 {
+                  "price": "68",
+                  "text": "Novaia 2019, Valpolicella Classico"
+                },
+                {
                   "price": "92",
                   "text": "Novaia 2018, Valpolicella Ripasso"
                 }
               ],
               "name": "V\u00e9n\u00e9tie"
+            },
+            {
+              "items": [
+                {
+                  "price": "268",
+                  "text": "Emidio Pepe 2017, Montepulciano"
+                }
+              ],
+              "name": "Abruzzes"
+            },
+            {
+              "items": [
+                {
+                  "price": "108",
+                  "text": "Tenuta San Guido \u00abLa Difese\u00bb 2022, Bolgheri"
+                },
+                {
+                  "price": "252",
+                  "text": "Armilia \u00abBrunello\u00bb 2013, Montalcino"
+                },
+                {
+                  "price": "585",
+                  "text": "Tenuta San Guido \u00abSassica\u00efa\u00bb 2021, Bolgheri"
+                },
+                {
+                  "price": "791",
+                  "text": "Tenuta San Guido \u00abSassica\u00efa\u00bb 2007, Bolgheri"
+                }
+              ],
+              "name": "Toscane"
+            },
+            {
+              "items": [
+                {
+                  "price": "196",
+                  "text": "Azienda Agricola San Salvatore \u00abGillo Dorfles\u00bb 2017, Paestum"
+                }
+              ],
+              "name": "Campanie"
+            },
+            {
+              "items": [
+                {
+                  "price": "236",
+                  "text": "Gian Franco \u00abES\u00bb 2020, Primitivo di Manduria"
+                }
+              ],
+              "name": "Les Pouilles"
+            },
+            {
+              "items": [
+                {
+                  "price": "116",
+                  "text": "Azienda Agricola Ferreri \u00abAl Merat\u00bb 2016, Trapani"
+                }
+              ],
+              "name": "Sicile"
+            },
+            {
+              "items": [
+                {
+                  "price": "112",
+                  "text": "Barrua 2018, Isola Dei Nuraghi"
+                },
+                {
+                  "price": "206",
+                  "text": "Montisci \u00abBarrosu\u00bb 2020, Mamoiada"
+                }
+              ],
+              "name": "Sardaigne"
             }
           ],
-          "name": "italie"
+          "name": "ITALIE"
         },
         {
           "groups": [
@@ -1730,7 +2016,7 @@
               "name": "Balaton"
             }
           ],
-          "name": "hongrie"
+          "name": "HOnGRIE"
         },
         {
           "groups": [
@@ -1747,6 +2033,10 @@
           "name": "ROUMAnIE"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false,
+        "gap_after_page_title": 2
+      },
       "title": "VInS ROUGES - EUROPE"
     },
     {
@@ -1767,78 +2057,7 @@
               "name": "Stellenbosh"
             }
           ],
-          "name": "afrique du sud"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "256",
-                  "text": "Catena Zapata \u00abAdriana Vineyard Malbec\u00bb 2018, Luyan de Cuyo"
-                },
-                {
-                  "price": "269",
-                  "text": "Cheval des Andes 2019, Luyan de Cuyo"
-                }
-              ],
-              "name": "Mendoza"
-            },
-            {
-              "items": [
-                {
-                  "price": "189",
-                  "text": "Colom\u00e9 \u00abCellarius Altura Maxima\u00bb 2016, Salta"
-                }
-              ],
-              "name": "Vall\u00e9e de Colchaquie"
-            }
-          ],
-          "name": "argentine"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "289",
-                  "text": "Rockford \u00abBaskett Press\u00bb 2016, Vall\u00e9e de Barossa"
-                },
-                {
-                  "price": "298",
-                  "text": "Torbreck \u00abThe Factor\u00bb 2018, Vall\u00e9e de Barossa"
-                },
-                {
-                  "price": "498",
-                  "text": "Henschke \u00abMount Edelstone\u00bb 2013, Vall\u00e9e d'Eden"
-                },
-                {
-                  "price": "1378",
-                  "text": "Henschke \u00abHill of Grace\u00bb 2017, Vall\u00e9e d'Eden"
-                }
-              ],
-              "name": "South Australia"
-            }
-          ],
-          "name": "Australie"
-        },
-        {
-          "groups": [
-            {
-              "items": [
-                {
-                  "price": "69",
-                  "text": "Errazuriz \u00abEstate Carmenere\u00bb 2021"
-                },
-                {
-                  "price": "369",
-                  "text": "Vinedo Chadwick 2010, Vall\u00e9e de Maipo"
-                }
-              ],
-              "name": "Vall\u00e9e d'Aconcagua"
-            }
-          ],
-          "name": "chili"
+          "name": "AFRIQUE DU SUD"
         },
         {
           "groups": [
@@ -1874,9 +2093,62 @@
                 }
               ],
               "name": "California"
+            },
+            {
+              "items": [
+                {
+                  "price": "226",
+                  "text": "Nicolas Jay \u00abPinot Noir\u00bb 2015, Willamette Vall\u00e9e"
+                }
+              ],
+              "name": "Oregon"
             }
           ],
-          "name": "\u00c9tats-Unis"
+          "name": "\u00c9TATS-UNIS"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "289",
+                  "text": "Rockford \u00abBaskett Press\u00bb 2016, Vall\u00e9e de Barossa"
+                },
+                {
+                  "price": "298",
+                  "text": "Torbreck \u00abThe Factor\u00bb 2018, Vall\u00e9e de Barossa"
+                },
+                {
+                  "price": "498",
+                  "text": "Henschke \u00abMount Edelstone\u00bb 2013, Vall\u00e9e d'Eden"
+                },
+                {
+                  "price": "1378",
+                  "text": "Henschke \u00abHill of Grace\u00bb 2017, Vall\u00e9e d'Eden"
+                }
+              ],
+              "name": "South Australia"
+            },
+            {
+              "items": [
+                {
+                  "price": "144",
+                  "text": "Ten Minutes By Tractor \u00abUp the Hill\u00bb 2021, Morning Peninsula"
+                }
+              ],
+              "name": "Victoria"
+            },
+            {
+              "items": [
+                {
+                  "price": "132",
+                  "text": "Dalrymple \u00abPinot Noir\u00bb 2018"
+                }
+              ],
+              "name": "Tasmanie"
+            }
+          ],
+          "name": "AUSTRALIE"
         },
         {
           "groups": [
@@ -1890,21 +2162,61 @@
               "name": "Hawk's Bay"
             }
           ],
-          "name": "Nouvelle-Z\u00e9lande"
+          "name": "NOUVELLE-Z\u00e9LAnDE"
         },
         {
           "groups": [
             {
               "items": [
                 {
-                  "price": "397",
-                  "text": "Beau Paysage Eishi Okamoto \u00abLe Bois\u00bb 2020, Yamanashi"
+                  "price": "148",
+                  "text": "Catena Zapata \u00abHistoric Rows\u00bb 2018, Luyan de Cuyo"
+                },
+                {
+                  "price": "256",
+                  "text": "Catena Zapata \u00abAdriana Vineyard Malbec\u00bb 2018, Luyan de Cuyo"
+                },
+                {
+                  "price": "269",
+                  "text": "Cheval des Andes 2019, Luyan de Cuyo"
                 }
               ],
-              "name": "Chubu"
+              "name": "Mendoza"
+            },
+            {
+              "items": [
+                {
+                  "price": "189",
+                  "text": "Colom\u00e9 \u00abCellarius Altura Maxima\u00bb 2016, Salta"
+                }
+              ],
+              "name": "Vall\u00e9e de Colchaquie"
+            },
+            {
+              "items": [
+                {
+                  "price": "98",
+                  "text": "Bodega Chacra \u00abBarda\u00bb 2024, Rio Negro"
+                }
+              ],
+              "name": "Patagonie"
             }
           ],
-          "name": "Japon"
+          "name": "ARGEnTIne"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "369",
+                  "text": "Vinedo Chadwick 2010, Vall\u00e9e de Maipo"
+                }
+              ],
+              "name": "Vall\u00e9e d'Aconcagua"
+            }
+          ],
+          "name": "CHILI"
         },
         {
           "groups": [
@@ -1919,8 +2231,25 @@
             }
           ],
           "name": "URUGUAY"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "397",
+                  "text": "Beau Paysage Eishi Okamoto \u00abLe Bois\u00bb 2020, Yamanashi"
+                }
+              ],
+              "name": "Chubu"
+            }
+          ],
+          "name": "JAPOn"
         }
       ],
+      "layout_overrides": {
+        "category_uppercase": false
+      },
       "title": "VInS ROUGES - nOUVEAU MOnDE"
     },
     {
@@ -2019,8 +2348,33 @@
             {
               "items": [
                 {
+                  "price": "216",
+                  "text": "Duval \u00abEulalie\u00bb Brut, C\u00f4te des Bars"
+                },
+                {
+                  "price": "278",
+                  "text": "Lelarge-Pugeot \u00abTradition\u00bb Extra Brut, Montagne de Reims"
+                }
+              ],
+              "name": "Champagne"
+            },
+            {
+              "items": [
+                {
+                  "price": "96",
+                  "text": "Chateau Belaygues \u00abVieux Chai\u00bb 2023, Fronton"
+                },
+                {
+                  "price": "178",
+                  "text": "Vial Magn\u00e8res \u00abLes Esp\u00e9rades\u00bb 2020, Collioure"
+                },
+                {
                   "price": "188",
                   "text": "Gilles Robin \u00abLes Marelles\u00bb 2024, Crozes-Hermitage"
+                },
+                {
+                  "price": "192",
+                  "text": "Scamandre 2016, Costi\u00e8res De N\u00eemes"
                 },
                 {
                   "price": "376",
@@ -2036,20 +2390,38 @@
             {
               "items": [
                 {
-                  "price": "404",
-                  "text": "Au Bon Climat \u00abReserve Talley\u00bb 1994, Arroyo Grande Valley"
-                }
-              ],
-              "name": "\u00c9tats-Unis"
-            },
-            {
-              "items": [
-                {
                   "price": "367",
                   "text": "Emrich Knoll \u00abRied Loibenberg\u00bb 2024, Wachau"
                 }
               ],
               "name": "Autriche"
+            },
+            {
+              "items": [
+                {
+                  "price": "125",
+                  "text": "Koehler Ruprecht \u00abSpatburgunder Kabinett\u00bb 2023, Pflaz"
+                }
+              ],
+              "name": "Allemagne"
+            },
+            {
+              "items": [
+                {
+                  "price": "450",
+                  "text": "Lopez De Heredia \u00abVina Tondonia\u00bb 2004, Rioja"
+                }
+              ],
+              "name": "Espagne"
+            },
+            {
+              "items": [
+                {
+                  "price": "404",
+                  "text": "Au Bon Climat \u00abReserve Talley\u00bb 1994, Arroyo Grande Valley"
+                }
+              ],
+              "name": "\u00c9tats-Unis"
             }
           ],
           "name": "MAGnUMS"

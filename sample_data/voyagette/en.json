@@ -1,16 +1,16 @@
 {
   "courses": [
     {
-      "description": "artichoke, gribiche sauce - stuffed onion, urfa, trout eggs",
+      "description": "artichoke, gribiche sauce ",
       "name": "AMUSE-BOUCHE"
     },
     {
-      "description": "beetroot, grape-seed mustard, red shiso, galangal",
+      "description": "beetroot, grape-seed mustard, red shiso, galanga",
       "name": "BABUSHKA"
     },
     {
-      "description": "red snapper, leek, bulle Tomer sabayon, fenugreek, parsley",
-      "name": "RED SABZI"
+      "description": "eggplant, shiitake broth, walnuts",
+      "name": "KISHKUSH"
     },
     {
       "description": "duck, smoky orange, celeri gel, tanzia",
@@ -19,8 +19,8 @@
   ],
   "dessert": [
     {
-      "description": "puffed freekeh, baharat crisp, black pepper-cinnamon cream, lime sorbet",
-      "name": "EASY PEASY LEMOn FREEKEH"
+      "description": "poached pear, rifat, sorbet, fennel, cider shot",
+      "name": "RE-PAT"
     }
   ],
   "title": "THE VOYAGETTE"

@@ -11,17 +11,13 @@
                   "text": "Estate Argyros \u00abVIN SANTO\u00bb 2015, Santorini"
                 }
               ],
-              "name": "GRECE"
+              "name": "Gr\u00e8ce"
             },
             {
               "items": [
                 {
                   "price": "18",
                   "text": "Domaine Agap\u00e9 \u00abH\u00e9lios Gewurztraminer\u00bb 2020, Alsace"
-                },
-                {
-                  "price": "19",
-                  "text": "Barm\u00e8s-Buecher \u00abLeimental\u00bb 2015, Alsace"
                 },
                 {
                   "price": "33",
@@ -41,11 +37,11 @@
             {
               "items": [
                 {
-                  "price": "39",
-                  "text": "Joh. Jos. Pr\u00fcm \u00abGoldkaps Auslese\u00bb 2011, Moselle"
+                  "price": "28",
+                  "text": "Joh. Jos. Pr\u00fcm \u00abAuslese\u00bb 2022, Bernkastel, Moselle"
                 }
               ],
-              "name": "allemagne"
+              "name": "Allemagne"
             },
             {
               "items": [
@@ -63,11 +59,20 @@
                   "text": "Ana\u00efs \u00abVoskehat Reserve\u00bb Ice Wine 2011, Armenie 20cl"
                 }
               ],
-              "name": "arm\u00e9nie"
+              "name": "Arm\u00e9nie"
+            },
+            {
+              "items": [
+                {
+                  "price": "19",
+                  "text": "Les Vergers Petit & Fils \u00abCidre de Glace\u00bb, Qu\u00e9bec "
+                }
+              ],
+              "name": "Canada"
             }
           ],
           "name": "petiteS douceurS",
-          "note": "verre 10cl"
+          "note": "10cl"
         },
         {
           "groups": [
@@ -106,7 +111,7 @@
             }
           ],
           "name": "Vin DOUX nATUREL",
-          "note": "verre 6cl"
+          "note": "8cl"
         },
         {
           "groups": [
@@ -131,13 +136,17 @@
                 {
                   "price": "22",
                   "text": "Heresia \u00abLe Jardin de Corse\u00bb, France"
+                },
+                {
+                  "price": "26",
+                  "text": "Domaine Roulot \u00abL'Abricot\u00bb Bourgogne, France"
                 }
               ],
               "name": null
             }
           ],
           "name": "LIQUEUR",
-          "note": "verre 4cl"
+          "note": "5cl"
         },
         {
           "groups": [
@@ -146,13 +155,39 @@
                 {
                   "price": "12",
                   "text": "Grandmont Gentiane, Limoges, France"
+                },
+                {
+                  "price": "16",
+                  "text": "Cocchi \u00abAperitivo Rosso\u00bb Pi\u00e9mont, Italie"
                 }
               ],
               "name": null
             }
           ],
           "name": "AMER",
-          "note": "verre 4cl"
+          "note": "5cl"
+        },
+        {
+          "groups": [
+            {
+              "items": [
+                {
+                  "price": "15",
+                  "text": "Mulassano \u00abBianco Di Torino Superiore\u00bb, Pi\u00e9mont"
+                },
+                {
+                  "price": "16",
+                  "text": "Cocchi \u00abStorico\u00bb, Pi\u00e9mont"
+                },
+                {
+                  "price": "21",
+                  "text": "Cocchi \u00abBarolo chinato\u00bb, Pi\u00e9mont"
+                }
+              ],
+              "name": "Italie"
+            }
+          ],
+          "name": "Vermouth"
         }
       ],
       "title": "DOUCEURS / AMERS"
@@ -389,6 +424,12 @@
           "note": "verre 4cl"
         }
       ],
+      "layout_overrides": {
+        "gap_after_category": 0.5,
+        "gap_after_group_block": 1,
+        "gap_after_page_title": 1,
+        "gap_before_subgroup": 0.5
+      },
       "title": "DIGESTIFS"
     }
   ]

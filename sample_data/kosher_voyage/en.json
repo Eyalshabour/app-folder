@@ -9,8 +9,8 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "tomato consomm\u00e9, tuna, smoked cucumber, lovage",
-      "name": "ADOM ADOM"
+      "description": " bresaola tuna, amba, wild bitter almonds, turnip",
+      "name": "uni-que"
     },
     {
       "description": "soft boiled egg, tahini foam, relish, mulukhiyah, bottarga, trout eggs, challah",
@@ -21,15 +21,11 @@
       "name": "PATRIYOTE"
     },
     {
-      "description": "red mullet, leek, bulle Tomer sabayon, fenugreek, parsley",
+      "description": "red snapper, leek, bulle Tomer sabayon, fenugreek, parsley",
       "name": "RED SABZI"
     }
   ],
   "dessert": [
-    {
-      "description": "water melon, feta, verbena oil, armenian cucumber sorbet",
-      "name": "AVATIACH"
-    },
     {
       "description": "vine-leaf oil, grapes, puffed rice, ayran ice cream",
       "name": "GEFEn"

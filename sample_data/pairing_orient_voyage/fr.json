@@ -10,8 +10,8 @@
       "wine": "Domaine Shumi \" Khikhvi Iberuli \" 2022, Kakh\u00e9tie , G\u00e9orgie"
     },
     {
-      "description": "consomm\u00e9 de tomate, crevette tigr\u00e9e, concombre fum\u00e9, liv\u00e8che",
-      "name": "ADOM ADOM",
+      "description": "oursin, amba, Amandes sauvages, navet",
+      "name": "uni-que",
       "wine": "Nana \u00abChardonnay\u00bb 2022, N\u00e9gev, Isra\u00ebl"
     },
     {
@@ -22,7 +22,7 @@
     {
       "description": "cabillaud matur\u00e9, pois chiches frits, girolles, persil, eau de shifka",
       "name": "PATRIYOTE",
-      "wine": "Sphera \u00abFirst Page\u00bb 2022, Judean Hills, Isra\u00ebl"
+      "wine": "Chateau Musar 2016, Vall\u00e9e de Bekaa, Liban"
     },
     {
       "description": "ris de veau, courgette, ail confit, feuilles de moutarde, vinaigrette de veau",
@@ -32,11 +32,11 @@
   ],
   "dessert": [
     {
-      "description": "Past\u00e8que, feta, huile de verveine, sorbet au concombre arm\u00e9nien",
-      "name": "AVATIACH"
+      "description": "Saint-Jacques, kumquat, ail noir",
+      "name": "saintatbil\u00e9"
     },
     {
-      "description": "Huile de feuille de vigne, raisin, riz souffl\u00e9, glace \u00e0 l'ayran",
+      "description": "huile de feuille de vigne, raisin, riz souffl\u00e9, glace \u00e0 l'ayran",
       "name": "GEFEn"
     }
   ],

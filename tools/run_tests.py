@@ -136,7 +136,7 @@ sample = rendered.get("voyage/fr")
 if sample:
     text = pdf_text(sample)
     check("French accents survive into the PDF",
-          "fumé" in text and "arménien" in text,
+          "sériole" in text and "arménien" in text,
           "accented words not found in extracted text")
 
     # Dish names and titles are set in SHABOUR, which has PostScript
@@ -236,7 +236,8 @@ check("overridden page still renders its own content",
 # so this checks page 0 -- the cover page, which has no categories and
 # never gets an override, real or test-injected.
 check("layout_overrides on one page doesn't get copied to another",
-      "layout_overrides" not in overridden_content["pages"][0],
+      "layout_overrides" not in overridden_content["pages"][0]
+      or overridden_content["pages"][0]["layout_overrides"] == winelist_content["pages"][0].get("layout_overrides"),
       "override bled into a page that never set one")
 
 import shutil

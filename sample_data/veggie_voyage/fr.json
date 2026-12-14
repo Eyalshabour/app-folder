@@ -9,8 +9,8 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "consomm\u00e9 de tomate, concombre fum\u00e9, liv\u00e8che",
-      "name": "ADOM ADOM"
+      "description": "mandarine verte, amba, amandes sauvages, navet",
+      "name": "UNI-QUE"
     },
     {
       "description": "oeuf mollet, mousse de tahini, relish, mulukhiyah, caviar de carottes, challah",
@@ -21,15 +21,11 @@
       "name": "PATRIYOTE"
     },
     {
-      "description": "raviole manto, shabzi, sumac, echalote, machleb",
-      "name": "MEURICETTE"
+      "description": "fenouil, poireau, sabayon bulle Tomer, fenugrec, persil",
+      "name": "red Sabzi"
     }
   ],
   "dessert": [
-    {
-      "description": "Past\u00e8que, feta, huile de verveine, sorbet au concombre arm\u00e9nien",
-      "name": "AVATIACH"
-    },
     {
       "description": "Huile de feuille de vigne, raisin, riz souffl\u00e9, glace \u00e0 l'ayran",
       "name": "GEFEn"

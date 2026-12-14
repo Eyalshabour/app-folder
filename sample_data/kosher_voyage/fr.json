@@ -9,8 +9,8 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "consomm\u00e9 de tomate, thon, concombre fum\u00e9, liv\u00e8che",
-      "name": "ADOM ADOM"
+      "description": "bresaola thon, amba, Amandes sauvages, navet",
+      "name": "uni-que"
     },
     {
       "description": "oeuf mollet, mousse de tahini, relish, mulukhiyah, poutargue, oeufs de truite, challah",
@@ -27,11 +27,7 @@
   ],
   "dessert": [
     {
-      "description": "Past\u00e8que, feta, huile de verveine, sorbet au concombre arm\u00e9nien",
-      "name": "AVATIACH"
-    },
-    {
-      "description": "Huile de feuille de vigne, raisin, riz souffl\u00e9, glace \u00e0 l'ayran",
+      "description": "huile de feuille de vigne, raisin, riz souffl\u00e9, glace \u00e0 l'ayran",
       "name": "GEFEn"
     }
   ],

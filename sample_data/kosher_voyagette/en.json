@@ -1,7 +1,7 @@
 {
   "courses": [
     {
-      "description": "artichoke, gribiche sauce - stuffed onion, urfa, trout eggs",
+      "description": "artichoke, gribiche sauce",
       "name": "AMUSE-BOUCHE"
     },
     {
@@ -9,18 +9,18 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "red mullet, leek, bulle Tomer sabayon, fenugreek, parsley",
-      "name": "RED SABZI"
+      "description": "eggplant, shiitake broth, walnuts",
+      "name": "KISHKUSH"
     },
     {
-      "description": "aged cod, fried chickpeas, girolles, parsley, shifka water",
-      "name": "PATRIYOTE"
+      "description": "red snapper, leek, bulle Tomer sabayon, fenugreek, parsley",
+      "name": "RED SABZI"
     }
   ],
   "dessert": [
     {
-      "description": "puffed freekeh, baharat crisp, black pepper-cinnamon cream, lime sorbet",
-      "name": "EASY PEASY LEMOn FREEKEH"
+      "description": "poached pear, rifat, sorbet, fennel, cider shot",
+      "name": "RE-PAT"
     }
   ],
   "title": "THE VOYAGETTE"

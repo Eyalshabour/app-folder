@@ -9,8 +9,8 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "brocoli, smoked carrot, g\u00e9n\u00e9pi bisque, harissa, cumin, celery",
-      "name": "ADOM ADOM"
+      "description": "green mandarine, urchin, amba, wild bitter almonds, turnip",
+      "name": "UNI-QUE"
     },
     {
       "description": "soft boiled egg, tahini foam, relish, mulukhiyah, bottarga, carrot caviar, challah",
@@ -21,15 +21,11 @@
       "name": "PATRIYOTE"
     },
     {
-      "description": "raviole manto, shabzi, sumac, shallot, machleb",
-      "name": "MEURICETTE"
+      "description": "red snapper, leek, bulle Tomer sabayon, fenugreek, parsley",
+      "name": "RED SABZI"
     }
   ],
   "dessert": [
-    {
-      "description": "water melon, feta, verbena oil, armenian cucumber sorbet",
-      "name": "AVATIACH"
-    },
     {
       "description": "vine-leaf oil, grapes, puffed rice, ayran ice cream",
       "name": "GEFEn"

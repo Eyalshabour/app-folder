@@ -9,18 +9,18 @@
       "name": "BABUSHKA"
     },
     {
-      "description": "poireau, sabayon bulle Tomer, fenugrec, persil",
-      "name": "RED SABZI"
+      "description": "aubergine, bouillon de shiitake, noix",
+      "name": "KISHKUSH"
     },
     {
-      "description": "raviole manto, oignon, chou-fleur, menthe, bouillon hamoud",
-      "name": "MEURICETTE"
+      "description": "fenouil, poireau, sabayon bulle Tomer, fenugrec, persil",
+      "name": "RED SABZI"
     }
   ],
   "dessert": [
     {
-      "description": "freekeh souffl\u00e9, croustillant baharat, cr\u00e8me poivre-canelle, sorbet citron vert\np\u00e2te \u00e0 chou, pralin\u00e9 pignons, amba, mangue, menthe",
-      "name": "EASY PEASY LEMOn FREEKEH"
+      "description": "poire poch\u00e9e, rifat, sorbet, fenouil, shot de cidre",
+      "name": "RE-PAT"
     }
   ],
   "title": "LA VOYAGETTE"

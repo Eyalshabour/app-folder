@@ -1,4 +1,5 @@
 {
+  "accord_extra_lines": [],
   "accord_header": "ACCORD METS ET VInS",
   "accord_price": "54 \u20ac",
   "footer_lines": [
@@ -10,13 +11,16 @@
       "text": "LA BULLE DE TOMER \u00abSHABOUR\u00bb / 12 \u20ac"
     },
     {
-      "text": "BENOIT LESUFFLEUR \u00abLA FOLLETIERE\u00bb 2020, NORMANDIE / 14 \u20ac"
+      "text": "ERIC BORDELET \u00abGRANIT\u00bb 2015, NORMANDIE / 20 \u20ac"
     },
     {
-      "text": "CHAMPAGNE LELARGE-PUGEOT \u00abTRADITION\u00bb EXTRA-BRUT / 22 \u20ac"
+      "text": "CHAMPAGNE DUVAL \u00abEULALIE\u00bb EXTRA-BRUT / 22 \u20ac"
     },
     {
-      "text": "CHAMPAGNE LELARGE-PUGEOT \u00abSAIGNEE DE MEUNIER\u00bb 2016, BRUT NATURE / 26 \u20ac"
+      "text": "CHAMPAGNE PAUL BARA \u00abGRAND ROSE DE BOUZY\u00bb NM, BRUT / 25 \u20ac"
+    },
+    {
+      "text": "CHAMPAGNE BRUNO PAILLARD \u00abMILLESIME\u00bb 2015, EXTRA BRUT / 37 \u20ac"
     },
     {
       "blank": true
@@ -34,11 +38,12 @@
       "text": "SAMUEL SMITH \u00abPURE BREWED ORGANIC LAGER\u00bb, ANGLETERRE / 12 \u20ac"
     }
   ],
-  "price": "87 \u20ac",
+  "price": "Truffe blanche d'Italie : 40 \u20ac",
   "section_header": "APERITIFS",
   "subprice": "Suppl\u00e9ment caviar : 38 \u20ac / 76 \u20ac",
   "subprice_extra_lines": [
     "Suppl\u00e9ment plat signature : 28 \u20ac"
   ],
+  "subtitle": "87 \u20ac",
   "title": "LA VOYAGETTE"
 }
